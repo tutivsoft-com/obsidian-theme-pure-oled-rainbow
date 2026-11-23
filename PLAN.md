@@ -2,9 +2,9 @@
 
 Pure black and pure white Obsidian surfaces with colourful folders, menus and note headings.
 
-**Status: planning only. No theme code has been written.**
+**Historical design plan from 13 November 2026.** See the [README](README.md) for the current theme source and installation instructions.
 
-Plan date: 13 November 2026. This repository currently contains this planning README only. The name is a descriptive working name; Community name availability must be checked before any future submission.
+At the time of this plan, the repository contained only planning notes and the theme name was still provisional.
 
 Search keywords: Obsidian theme, OLED, AMOLED, pure black, pure white, rainbow folders, colourful file explorer.
 
@@ -17,8 +17,6 @@ People who want the Pure OLED Black White foundation with much richer navigation
 Rahul requested this additional theme on 13 November 2026: keep pure black and pure white backgrounds, add at least 20 folder colours, vary colours through every nesting level, and colour menus and actual headings.
 
 - [Existing Pure OLED Black White foundation](https://github.com/tutivsoft-com/pure-oled-black-white)
-
-The Reddit links come from the preceding idea research and represent qualitative demand, not a market-size estimate or proof that existing themes do not solve the problem. For Pure OLED Rainbow, the additional requirement comes directly from the owner. Other themes and snippets may already address parts of these needs.
 
 ## Planned appearance and features
 
@@ -61,7 +59,7 @@ Official references for later implementation:
 - [Submit a theme](https://docs.obsidian.md/Themes/App%20themes/Submit%20your%20theme)
 - [Developer policies](https://docs.obsidian.md/community-directory/developer-policies)
 
-These are future work items. No release, installation instructions, compatibility certification or Community listing is being claimed by this planning repository.
+The checklist below records the acceptance work proposed at the planning stage.
 
 ## Acceptance checklist for later implementation
 
@@ -75,6 +73,6 @@ These are future work items. No release, installation instructions, compatibilit
 - [ ] Review screenshots for private information and verify all published documentation and asset paths.
 - [ ] Verify the default branch, release revision and uploaded assets before calling any future release complete.
 
-## Current boundary
+## Original planning scope
 
-Only repository creation and this Markdown plan are authorised in this task. Do not add theme CSS, manifests, screenshots, release tags or submissions as part of this planning work. Future work stays on this repository's verified primary branch.
+The original planning task covered creating the repository and writing this plan.

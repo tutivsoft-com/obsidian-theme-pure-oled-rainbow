@@ -1,4 +1,4 @@
-/* Pure OLED Rainbow 3.2.0. MIT. */
+/* Pure OLED Rainbow 3.2.1. MIT. */
 
 body.theme-dark {
   color-scheme: dark;
@@ -70,11 +70,11 @@ body.theme-light {
   --accent-l: 45%;
   --text-normal: #202939;
   --text-muted: #536178;
-  --text-faint: #6c7a90;
+  --text-faint: #64728a;
   --text-on-accent: #ffffff;
   --text-on-accent-inverted: #000000;
   --oled-border: #d7deea;
-  --oled-border-hover: #92a1b8;
+  --oled-border-hover: #8090a8;
   --oled-shadow: 0 0 0 1px #d7deea, 0 8px 30px rgb(40 60 90 / 12%);
   --text-selection: #d8e8ff;
   --text-highlight-bg: #ffecad;
@@ -306,21 +306,21 @@ body.theme-dark {
 body.theme-light {
   --rainbow-0: hsl(5 74% 36%);
   --rainbow-1: hsl(192 74% 30%);
-  --rainbow-2: hsl(54 74% 36%);
+  --rainbow-2: hsl(54 74% 28%);
   --rainbow-3: hsl(280 74% 30%);
-  --rainbow-4: hsl(133 74% 36%);
+  --rainbow-4: hsl(133 74% 30%);
   --rainbow-5: hsl(333 74% 30%);
-  --rainbow-6: hsl(92 74% 36%);
+  --rainbow-6: hsl(92 74% 29%);
   --rainbow-7: hsl(236 74% 30%);
   --rainbow-8: hsl(27 74% 36%);
   --rainbow-9: hsl(169 74% 30%);
   --rainbow-10: hsl(302 74% 36%);
-  --rainbow-11: hsl(73 74% 30%);
+  --rainbow-11: hsl(73 74% 28%);
   --rainbow-12: hsl(217 74% 36%);
   --rainbow-13: hsl(352 74% 30%);
-  --rainbow-14: hsl(113 74% 36%);
+  --rainbow-14: hsl(113 74% 30%);
   --rainbow-15: hsl(260 74% 30%);
-  --rainbow-16: hsl(43 74% 36%);
+  --rainbow-16: hsl(43 74% 32%);
   --rainbow-17: hsl(150 74% 30%);
   --rainbow-18: hsl(321 74% 36%);
   --rainbow-19: hsl(202 74% 30%);
