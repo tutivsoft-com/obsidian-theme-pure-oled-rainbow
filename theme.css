@@ -1,4 +1,4 @@
-/* Pure OLED Rainbow 3.2.1. MIT. */
+/* Pure OLED Rainbow 3.2.2. MIT. */
 
 body.theme-dark {
   color-scheme: dark;
@@ -105,6 +105,9 @@ body.theme-light {
   --interactive-hover: var(--oled-surface);
   --interactive-accent: var(--oled-surface);
   --interactive-accent-hover: var(--oled-surface);
+  --checkbox-color: var(--color-blue);
+  --checkbox-color-hover: var(--color-cyan);
+  --checkbox-marker-color: var(--oled-surface);
   --text-on-accent: var(--color-blue);
   --text-accent: var(--color-blue);
   --text-accent-hover: var(--color-cyan);

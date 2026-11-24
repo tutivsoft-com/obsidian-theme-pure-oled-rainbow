@@ -83,6 +83,16 @@ class ThemeTests(unittest.TestCase):
             with self.subTest(mode=mode, property="--oled-border-hover"):
                 self.assertGreaterEqual(contrast(properties["--oled-border-hover"], surface), 3.0)
 
+    def test_checked_checkbox_fill_and_marker_contrast_in_both_modes(self):
+        shared = properties_for("body.theme-dark,\nbody.theme-light")
+        self.assertEqual(shared["--checkbox-marker-color"], "var(--oled-surface)")
+        for mode in ("dark", "light"):
+            properties = properties_for(f"body.theme-{mode}")
+            for name in ("--checkbox-color", "--checkbox-color-hover"):
+                with self.subTest(mode=mode, property=name):
+                    variable = shared[name].removeprefix("var(").removesuffix(")")
+                    self.assertGreaterEqual(contrast(properties[variable], properties["--oled-surface"]), 3.0)
+
     def test_folder_colors_cycle_through_twenty_slots_without_counting_files(self):
         matcher = cssselect2.Matcher()
         for rule in RULES:

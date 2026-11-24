@@ -2,9 +2,9 @@
 
 Pure black and pure white Obsidian surfaces with colourful folders, menus and note headings.
 
-Source version 3.2.1. Supports dark and light modes. The manifest requires Obsidian 1.15.1 or later.
+Source version 3.2.2. Supports dark and light modes. The manifest requires Obsidian 1.15.1 or later.
 
-The 20-colour sequence rotates by sibling order and shifts according to the parent folder. Colours remain stable as you browse. Sorting or moving folders can change their place in the sequence.
+The 20-colour sequence rotates by the sibling order Obsidian renders and shifts according to the parent folder. Colours can change when scrolling a long folder list because Obsidian removes off-screen rows. Sorting or moving folders can also change their place in the sequence.
 
 ## Preview
 
@@ -22,6 +22,6 @@ These screenshots were captured in Obsidian 1.15.1 on Windows.
 
 ## Source checks
 
-Install `tinycss2` and `cssselect2` in a Python environment, then run `python -B -m unittest discover -s tests -v` from the repository root. The checks cover the palette contrast, folder sibling selectors, core surface colours and source version. Rendering in Obsidian requires a separate app check.
+Install `tinycss2` and `cssselect2` in a Python environment, then run `python -B -m unittest discover -s tests -v` from the repository root. The checks cover the palette contrast, folder sibling selectors, core surface colours and source version. See the [24 November 2026 Obsidian UI verification](docs/ui-qa/2026-11-24/README.md) for the live cases and screenshots.
 
 See the [original design plan](PLAN.md). [MIT license](LICENSE).
