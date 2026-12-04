@@ -10,7 +10,8 @@ import tinycss2
 
 
 ROOT = Path(__file__).resolve().parents[1]
-STYLESHEET = (ROOT / "theme.css").read_text(encoding="utf-8")
+SOURCE_ROOT = ROOT / "next-release"
+STYLESHEET = (SOURCE_ROOT / "theme.css").read_text(encoding="utf-8")
 RULES = tinycss2.parse_stylesheet(STYLESHEET, skip_comments=True, skip_whitespace=True)
 
 
@@ -51,7 +52,7 @@ def contrast(first, second):
 
 class ThemeTests(unittest.TestCase):
     def test_source_version_agrees_with_manifest(self):
-        manifest = json.loads((ROOT / "manifest.json").read_text(encoding="utf-8"))
+        manifest = json.loads((SOURCE_ROOT / "manifest.json").read_text(encoding="utf-8"))
         self.assertRegex(manifest["version"], r"^\d+\.\d+\.\d+$")
         self.assertTrue(STYLESHEET.startswith(f'/* {manifest["name"]} {manifest["version"]}.'))
         self.assertIn(f'Source version {manifest["version"]}.', (ROOT / "README.md").read_text(encoding="utf-8"))
@@ -111,17 +112,16 @@ class ThemeTests(unittest.TestCase):
                 slots.append(matches[-1][3])
         self.assertEqual(slots, [index % 20 for index in range(45)])
 
-    def test_each_folder_style_query_uses_its_palette_color(self):
-        colors = {}
-        for rule in RULES:
-            if rule.type != "at-rule" or rule.lower_at_keyword != "container":
-                continue
-            match = re.fullmatch(r"rainbow-folder style\(--rainbow-index: (\d+)\)", rule_selector(rule))
-            if match:
-                nested_rule, = tinycss2.parse_rule_list(rule.content, skip_whitespace=True)
-                self.assertEqual(rule_selector(nested_rule), ".nav-folder > .nav-folder-title")
-                colors[int(match[1])] = declarations(nested_rule.content)["--folder-accent"]
-        self.assertEqual(colors, {index: f"var(--rainbow-{index})" for index in range(20)})
+    def test_palette_lightness_and_slot_weights_preserve_all_twenty_colors(self):
+        self.assertNotIn("@container", STYLESHEET)
+        title = properties_for(".nav-folder > .nav-folder-title")
+        for mode in ("dark", "light"):
+            palette = properties_for(f"body.theme-{mode}")
+            for index in range(20):
+                original = re.fullmatch(r"hsl\((\d+) 74% (\d+)%\)", palette[f"--rainbow-{index}"])
+                self.assertEqual(palette[f"--rainbow-light-{index}"], original[2])
+                self.assertIn(f"var(--rainbow-weight-{index}) * {original[1]}", title["--folder-accent"])
+                self.assertIn(f"var(--rainbow-weight-{index}) * var(--rainbow-light-{index})", title["--folder-accent"])
 
 
 if __name__ == "__main__":

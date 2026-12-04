@@ -25,3 +25,7 @@ These screenshots were captured in Obsidian 1.15.1 on Windows.
 Install `tinycss2` and `cssselect2` in a Python environment, then run `python -B -m unittest discover -s tests -v` from the repository root. The checks cover the palette contrast, folder sibling selectors, core surface colours and source version. See the [24 November 2026 Obsidian UI verification](docs/ui-qa/2026-11-24/README.md) for the live cases and screenshots.
 
 See the [original design plan](PLAN.md). [MIT license](LICENSE).
+
+## Next source version
+
+Source version 3.2.3. Warning fixes and smoke checks use the next source [manifest](next-release/manifest.json) and [stylesheet](next-release/theme.css). The root installation files remain at published version 3.2.2. This next version is not published.
