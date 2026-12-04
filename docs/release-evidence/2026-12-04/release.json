@@ -5,10 +5,64 @@
   "checks": "python -B -m unittest discover -s tests -v",
   "result": "Passed",
   "asset_sha256": {
-    "manifest.json": "4ef9b4106ac040089cfe7b8d50602f734c98142d3c3e54c35c78b727b3a75a13",
+    "manifest.json": "7211c08f7830740ebc25e930228ba722cf26488a248abd60f21ce7ef1dff7b59",
     "theme.css": "769455af8793bd210724a2c049f91cdcd9fca6222ec0574f05f47939557f5b15"
   },
   "checked_at": "2026-12-04T17:26:37.550920+00:00",
   "community": "Publication pending",
-  "acceptance_scope": "Local stylesheet and source tests. Existing dated desktop evidence is retained. No new physical mobile or e-ink check."
+  "acceptance_scope": "Local stylesheet and source tests. Existing dated desktop evidence is retained. No new physical mobile or e-ink check.",
+  "preview": {
+    "kind": "theme",
+    "id": "pure-oled-rainbow",
+    "sha": "3dd71f357b1bba44c1cacbd9d582bb8c5b733c9e",
+    "ref": "3dd71f357b1bba44c1cacbd9d582bb8c5b733c9e",
+    "status": "Completed",
+    "observedAt": "2026-12-04T17:37:09.565Z",
+    "findings": [
+      "CSS style-container-query partial-support warning for scanner baseline Obsidian 1.11.4. Current manifest minimum is 1.15.1; local palette and source tests passed."
+    ]
+  },
+  "github_release_url": "https://github.com/tutivsoft-com/obsidian-theme-pure-oled-rainbow/releases/tag/3.2.2",
+  "public_tag": "3.2.2",
+  "public_candidate_commit": "3dd71f357b1bba44c1cacbd9d582bb8c5b733c9e",
+  "github_published_at": "2026-12-04T17:40:54Z",
+  "downloaded_asset_sha256": {
+    "manifest.json": "7211c08f7830740ebc25e930228ba722cf26488a248abd60f21ce7ef1dff7b59",
+    "theme.css": "769455af8793bd210724a2c049f91cdcd9fca6222ec0574f05f47939557f5b15"
+  },
+  "downloaded_assets_verified": true,
+  "state": "Verified Obsidian Community Current release",
+  "asset_verified_at": "2026-12-04T17:41:03.565149+00:00",
+  "public_listing": {
+    "url": "https://community.obsidian.md/themes/pure-oled-rainbow",
+    "version": "3.2.2",
+    "observed_at": "2026-12-04T17:54:23.681Z",
+    "screenshot_loaded": true,
+    "screenshot_dimensions": [
+      512,
+      288
+    ],
+    "obsidian_handoff_link_present": true
+  },
+  "description_correction": {
+    "change": "Removed stale planning-only wording. Report Print also names the shipped print stylesheet.",
+    "public_readback_at": "2026-12-04T17:58:24.488Z"
+  },
+  "final_audit": {
+    "kind": "theme",
+    "id": "pure-oled-rainbow",
+    "version": "3.2.2",
+    "sha": "3dd71f357b1bba44c1cacbd9d582bb8c5b733c9e",
+    "status": "Completed",
+    "currentVersion": "3.2.2",
+    "observedAt": "2026-12-04T17:48:06.146Z",
+    "findings": [
+      "CSS style-container-query partial support at the scanner baseline 1.11.4"
+    ]
+  },
+  "finding_dispositions": {
+    "CSS style-container-query partial support at the scanner baseline 1.11.4": "The scanner reports a 1.11.4 baseline. This theme requires 1.15.1, and its local stylesheet and palette checks passed. Keep this compatibility warning visible."
+  },
+  "community_url": "https://community.obsidian.md/account/themes/pure-oled-rainbow",
+  "community_publication_confirmed": true
 }
