@@ -1,0 +1,14 @@
+{
+  "name": "Pure OLED Rainbow",
+  "version": "3.2.2",
+  "repository": "tutivsoft-com/obsidian-theme-pure-oled-rainbow",
+  "checks": "python -B -m unittest discover -s tests -v",
+  "result": "Passed",
+  "asset_sha256": {
+    "manifest.json": "4ef9b4106ac040089cfe7b8d50602f734c98142d3c3e54c35c78b727b3a75a13",
+    "theme.css": "769455af8793bd210724a2c049f91cdcd9fca6222ec0574f05f47939557f5b15"
+  },
+  "checked_at": "2026-12-04T17:26:37.550920+00:00",
+  "community": "Publication pending",
+  "acceptance_scope": "Local stylesheet and source tests. Existing dated desktop evidence is retained. No new physical mobile or e-ink check."
+}

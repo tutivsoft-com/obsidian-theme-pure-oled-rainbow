@@ -1,0 +1,12 @@
+test_checked_checkbox_fill_and_marker_contrast_in_both_modes (test_theme.ThemeTests.test_checked_checkbox_fill_and_marker_contrast_in_both_modes) ... ok
+test_core_surfaces_use_pure_black_or_white (test_theme.ThemeTests.test_core_surfaces_use_pure_black_or_white) ... ok
+test_each_folder_style_query_uses_its_palette_color (test_theme.ThemeTests.test_each_folder_style_query_uses_its_palette_color) ... ok
+test_folder_colors_cycle_through_twenty_slots_without_counting_files (test_theme.ThemeTests.test_folder_colors_cycle_through_twenty_slots_without_counting_files) ... ok
+test_source_version_agrees_with_manifest (test_theme.ThemeTests.test_source_version_agrees_with_manifest) ... ok
+test_stylesheet_and_selectors_parse (test_theme.ThemeTests.test_stylesheet_and_selectors_parse) ... ok
+test_text_and_selected_item_borders_have_contrast (test_theme.ThemeTests.test_text_and_selected_item_borders_have_contrast) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.051s
+
+OK
