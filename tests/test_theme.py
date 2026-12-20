@@ -51,6 +51,16 @@ def contrast(first, second):
 
 
 class ThemeTests(unittest.TestCase):
+    def test_both_packages_identify_the_same_theme_and_load_no_remote_assets(self):
+        for package in (ROOT, SOURCE_ROOT):
+            with self.subTest(package=package.name):
+                manifest = json.loads((package / "manifest.json").read_text(encoding="utf-8"))
+                self.assertEqual(manifest["name"], "Pure OLED Rainbow")
+                self.assertEqual(manifest["author"], "TutivSoft")
+                css = (package / "theme.css").read_text(encoding="utf-8")
+                self.assertTrue(css.startswith(f'/* {manifest["name"]} {manifest["version"]}.'))
+                self.assertNotRegex(css, r"(?i)@import\b|url\(\s*['\"]?(?:https?:)?//")
+
     def test_source_version_agrees_with_manifest(self):
         manifest = json.loads((SOURCE_ROOT / "manifest.json").read_text(encoding="utf-8"))
         self.assertRegex(manifest["version"], r"^\d+\.\d+\.\d+$")
